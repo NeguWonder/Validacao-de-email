@@ -1,0 +1,110 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(56, 86, 150);
+    color: aliceblue;
+}
+
+main {
+    width: 100vh;
+    height: 100vh;
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+}
+
+#caixa-geral {
+    width: 70%;
+    height: 60vh;
+    background: rgba(213, 207, 253 0.50);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    gap: 15px;
+    background-color: rgb(40, 40, 119);
+    background: rgba(34, 20, 34, 0.9);
+}
+
+h2 {
+    margin: 0%;
+}
+
+.caixa1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0 10px 0;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.senha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.senha a {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    justify-content: flex-end;
+    color: aliceblue;
+}
+
+input {
+    background-color: rgb(238, 243, 243);
+    width: 25vw;
+    height: 3vh;
+    border-radius: 5px;
+}
+
+.criar-conta {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+.fundo {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0px;
+    display: flex;
+    align-items: center;
+    z-index: -1;
+}
+
+button {
+    margin-top: 15px;
+    width: 7rem;
+    height: 1.5rem;
+    background-color: rgb(122, 147, 194);
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
